@@ -232,6 +232,17 @@ The following photographs and screenshots are included with the graduation proje
 
 Seven recorded experimental map sets are available in [`src/a3_maps/`](src/a3_maps/). The repository also provides several Nav2 controller configurations and selectable odometry sources to support comparison and troubleshooting.
 
+## Hardware demonstration videos
+
+The following short, time-lapse recordings show the physical AMR Mini during graduation-project experiments. Both videos are hosted on Google Drive.
+
+| Recording | Link |
+| --- | --- |
+| Hardware demonstration 1 | [Watch video](https://drive.google.com/file/d/13AW79PNY3TwAEPkaBxY4uwB9QTv1CAD9/view) |
+| Hardware demonstration 2 | [Watch video](https://drive.google.com/file/d/12fw_IxAX9yQEfZX1WO9iWqLpULlFs5SE/view) |
+
+These recordings provide supplementary evidence of the physical robot. The full-length continuous capstone recording required by the AMR Mastery Hardware Track is still pending.
+
 ## Engineering decisions and current limitations
 
 - The split Raspberry Pi/PC deployment keeps USB motor and LiDAR communication on the robot and moves computationally intensive navigation tasks to the host PC.
@@ -250,11 +261,11 @@ Seven recorded experimental map sets are available in [`src/a3_maps/`](src/a3_ma
 | --- | --- |
 | ROS 2 workspace and hardware firmware | [ROS 2 packages](src/) and [ESP32 firmware](firmware/diff_tune_PID/) |
 | Physical robot photographs and experimental results | [Project assets](assets/) |
-| Hardware demonstration | Recorded by the author; video link pending |
+| Hardware demonstration | [Two short physical robot recordings](#hardware-demonstration-videos); full-length mission evidence pending |
 | Gazebo capstone mission | Complete mission video pending |
 | Course progress (AS01–AS22) | Course study completed; individual assignment evidence pending |
 | Final technical report | Pending |
-| Submission version | `v1.0-submission` |
+| Submission version | `v1.0-submission` (planned review tag) |
 
 ### Available project material
 
@@ -272,7 +283,7 @@ Seven recorded experimental map sets are available in [`src/a3_maps/`](src/a3_ma
 | AS21 — Hardware patrol, docking and undocking | [Waypoint task management](src/a3_web/a3_web/tasks.py) | Route support available; docking and undocking evidence pending |
 | AS22 — GitHub publication | [Public repository](https://github.com/longnbk4/AMR-Mobile-Robot) | Published with English documentation |
 
-The project artifacts above are relevant to the assignments. Completion of each assignment will be documented separately with its own implementation and evidence. The full continuous capstone run and the required demonstration video links remain pending.
+The project artifacts above are relevant to the assignments. Completion of each assignment will be documented separately with its own implementation and evidence. The full continuous capstone mission recording and the required YouTube submission link remain pending.
 
 See the [official AMR Mastery certification requirements](https://github.com/MechaMind-Labs/AMR-Mastery/blob/main/CERTIFICATION.md).
 
