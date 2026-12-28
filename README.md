@@ -97,7 +97,7 @@ AMR-Mobile-Robot/
     └── atlas_slam/           # SLAM, AMCL, Nav2, and collision monitoring
 ```
 
-The repository root is also the ROS 2 workspace root. Recorded maps are organized under `src/a3_maps/<map_name>/` with matching YAML, PGM, data, and pose-graph files.
+The repository root is also the ROS 2 workspace root. Recorded maps are stored in `src/a3_maps/` with YAML, PGM, data, and pose-graph files. The application-ready default map is in `src/a3_maps/map1/`.
 
 ## Installation
 
@@ -242,19 +242,39 @@ Seven recorded experimental map sets are available in [`src/a3_maps/`](src/a3_ma
 
 ## AMR Mastery certification submission
 
-This graduation project is being prepared as a candidate for the MechaMind Labs AMR Mastery Hardware Track. The source code and experimental images are available in this repository. The remaining certification evidence will be linked here when prepared.
+**Track: Hardware Track.** This repository contains my graduation project, AMR Mini (A3), and is being prepared for the MechaMind Labs AMR Mastery Certificate of Completion. I have completed the course lessons and tracked my study progress in a spreadsheet. Assignment-specific evidence is still being organized.
 
-| Submission item | Status |
+### Demonstrations and evidence
+
+| Item | Status |
 | --- | --- |
-| ROS 2 workspace and hardware firmware | Available in this repository |
-| Project overview and installation guide | Available in this README |
-| Hardware demonstration video | To be linked |
-| Continuous Gazebo capstone demonstration | To be recorded and linked |
-| Assignment evidence (AS01–AS22) | To be organized and verified |
-| Technical report (`docs/report.md`) | To be prepared |
-| Submission tag (`v1.0-submission`) | To be created after validation |
+| ROS 2 workspace and hardware firmware | [ROS 2 packages](src/) and [ESP32 firmware](firmware/diff_tune_PID/) |
+| Physical robot photographs and experimental results | [Project assets](assets/) |
+| Hardware demonstration | Recorded by the author; video link pending |
+| Gazebo capstone mission | Complete mission video pending |
+| Course progress (AS01–AS22) | Course study completed; individual assignment evidence pending |
+| Final technical report | Pending |
+| Submission version | `v1.0-submission` |
 
-See the [official AMR Mastery certification requirements](https://github.com/MechaMind-Labs/AMR-Mastery/blob/main/CERTIFICATION.md) for the required capstone mission, assignment evidence, demo recordings, and submission process.
+### Available project material
+
+| Assignment | Relevant material | Evidence status |
+| --- | --- | --- |
+| AS08 — URDF and RViz | [Robot description](src/a3_description/) | Model and launch files available |
+| AS09 — Obstacle avoidance | [Collision monitoring configuration](src/atlas_slam/config/collision_monitor_params.yaml) | Implementation available; Gazebo demonstration pending |
+| AS14 — SLAM mapping | [SLAM launch](src/atlas_slam/launch/slam.launch.py) | Implementation available |
+| AS15 — Map saving | [Recorded maps](src/a3_maps/) | Map artifacts available |
+| AS16 — Nav2 navigation | [Navigation launch](src/atlas_slam/launch/navigation.launch.py) | Implementation available |
+| AS17 — Patrol and docking | [Waypoint task management](src/a3_web/a3_web/tasks.py) | Route support available; docking mission evidence pending |
+| AS18 — Hardware bringup | [Bringup package](src/a3_bringup/) and [firmware](firmware/diff_tune_PID/) | Hardware code and images available |
+| AS19 — Hardware mapping | [Recorded maps](src/a3_maps/) and [mapping screenshot](src/a3_web/docs/quet_ban_do.png) | Project artifacts available |
+| AS20 — Hardware navigation | [Navigation screenshot](src/a3_web/docs/dieu_huong.png) and [Nav2 configuration](src/atlas_slam/config/) | Project artifacts available |
+| AS21 — Hardware patrol, docking and undocking | [Waypoint task management](src/a3_web/a3_web/tasks.py) | Route support available; docking and undocking evidence pending |
+| AS22 — GitHub publication | [Public repository](https://github.com/longnbk4/AMR-Mobile-Robot) | Published with English documentation |
+
+The project artifacts above are relevant to the assignments. Completion of each assignment will be documented separately with its own implementation and evidence. The full continuous capstone run and the required demonstration video links remain pending.
+
+See the [official AMR Mastery certification requirements](https://github.com/MechaMind-Labs/AMR-Mastery/blob/main/CERTIFICATION.md).
 
 ## Author and acknowledgments
 
