@@ -287,6 +287,11 @@ The project artifacts above are relevant to the assignments. Completion of each 
 
 See the [official AMR Mastery certification requirements](https://github.com/MechaMind-Labs/AMR-Mastery/blob/main/CERTIFICATION.md).
 
+## Technical Report
+
+[Read the full project report](docs/report.md)
+
+
 ## Author and acknowledgments
 
 Graduation project by [@longnbk4](https://github.com/longnbk4).
